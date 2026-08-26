@@ -203,8 +203,3 @@ Sidebar toggles:
 HurriAid is a demo and not a substitute for official guidance. Always follow local emergency managers and the National Hurricane Center. The app intentionally avoids medical or legal advice and limits notes to short, plain‑language tips.
 
 ---
-
-## License
-
-Choose a license appropriate for your use (e.g., MIT, Apache‑2.0, or proprietary). Add a `LICENSE` file at the repo root.
-
